@@ -1,0 +1,1 @@
+@nlokare attempted to refactor email escrow functions to be testable, but ended up breaking the code. Looking into using supertest -> https://github.com/visionmedia/supertest for testing HTTP
