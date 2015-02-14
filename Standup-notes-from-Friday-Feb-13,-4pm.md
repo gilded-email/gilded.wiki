@@ -11,7 +11,7 @@ Just finished mentor meeting with Josh W and Dan T. They think we're in a great 
 * Handbuilt SMTP server -- @nlokare is excited about this, but admits it's a large project
 
 ### Priorities
-1. Deploying landing page. @nlokare and @dsernst will finish this up.
+1. ~~Deploying landing page. @nlokare and @dsernst will finish this up.~~
 2. Spec's for @bcbcb and @csreyes work.
 3. Filling out the rest of @nlokare and @dsernst tests
 4. Laying the front-end foundation in React. @csreyes and @bcbcb will work on this today.
