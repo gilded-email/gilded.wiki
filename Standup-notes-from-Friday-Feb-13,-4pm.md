@@ -1,4 +1,4 @@
-Just finished mentor meeting with Josh W and Dan T.
+Just finished mentor meeting with Josh W and Dan T. They think we're in a great place. Just need to keep finding exciting things to work on, and stay busy.
 
 ### Features we're excited about
 * LinkedIn on backend -- @csreyes has some ideas about this for looking up people
