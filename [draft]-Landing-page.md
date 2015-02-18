@@ -47,7 +47,7 @@ Keep the money you earn.
 
                      {velvet rope}
 
-Give friends & family exclusive access to your inbox.
+Give friends & family direct access to your inbox.
 
 ------------------------------------------------------------
 
