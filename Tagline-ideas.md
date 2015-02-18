@@ -1,5 +1,3 @@
-Taglines
-
 First columns are for our ratings of the tagline, 0 - 5.
 
 | David | Neil | Tagline |
