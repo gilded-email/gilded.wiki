@@ -3,7 +3,7 @@ Taglines
 First columns are for our ratings of the tagline, 0 - 5.
 
 | David | Neil | Tagline |
---------------------------
+|---|---|----------------|
 | 2 | 0 | Your time is money |
 | 3 | 0 | Advertisers pay you |
 | 1 | 0 | Advertisers must pay to say |
