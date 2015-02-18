@@ -45,7 +45,7 @@ Keep the money you earn.
 
                       Curate VIPs
 
-                    {velvet rope}
+                       {velvet rope}
 
 Give friends & family exclusive access to your inbox.
 
