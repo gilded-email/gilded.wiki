@@ -8,8 +8,8 @@
 - [ ] make signup.html #thankyou punctuation more consistent
 - [ ] add "Sign up another" link to signup.html #thankyou
 * `nav > a:active` highlighted two at once
-* Switching pages to <Join> affected credibility
-- [ ] Turn <Join> into inline form
+* Switching pages to Signup.html affected credibility
+- [ ] Turn `<Join>` into inline form
 * Testimonial blockquote vertical white lines seem inconsistent. (Maybe? Beth not 100% sure)
 - [ ] Change `Back to top` color to white
 * "texture feels like failed to load"
