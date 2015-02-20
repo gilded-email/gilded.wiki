@@ -1,5 +1,5 @@
 * Full-height landing image.
-* s/Take back/Take/   `'back` seems unnecessary
+* s/Take back/Take/   `'back' seems unnecessary`
 - [ ] increase img#works margin-bottom
 * #time tagline is superfluous. repeats above the fold taglines
 * .viptext red is too red. "It's a little sleezy"
