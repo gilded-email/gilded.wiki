@@ -2,27 +2,27 @@
 
 ### Bren:
 - [ ] Complete Dashboard
-  - [ ] Build out History page to show escrow emails
-  - [ ] Update Settings page as Christian mentioned
+  - [x] Build out History page to show escrow emails
+  - [x] Update Settings page as Christian mentioned
   - [ ] Make it look nice overall
 
 ### Christian:
-- [ ] Reformat the settings page
-  - [ ] show current email
-  - [ ] fix change password
-  - [ ] show current rate
-  - [ ] present Balance better
+- [x] Reformat the settings page
+  - [x] show current email
+  - [x] fix change password
+  - [x] show current rate
+  - [x] present Balance better
 
 ### Neil:
-- [ ] Get landing page deployed
-- [ ] Tests for new server functions
-  - [ ] change your password
-  - [ ] update rate
-  - [ ] update forwarding email
-- [ ] Get Bren and Christian code they need for the API
+- [x] Get landing page deployed
+- [x] Tests for new server functions
+  - [x] change your password
+  - [x] update rate
+  - [x] update forwarding email
+- [x] Get Bren and Christian code they need for the API
 
 ### David:
-- [ ] Get the new landing page deployed
+- [x] Get the new landing page deployed
 - [ ] Incorporate Junior's feedback for landing page
 - [ ] Usable new landing page on mobile
 - [ ] Send confirmation email on Waiting List signup
