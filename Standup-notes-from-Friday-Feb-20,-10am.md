@@ -24,5 +24,5 @@
 ### David:
 - [x] Get the new landing page deployed
 - [ ] ~Incorporate Junior's feedback for landing page~ *Punting for now*
-- [ ] Usable new landing page on mobile
-- [ ] Send confirmation email on Waiting List signup
+- [x] Usable new landing page on mobile
+- [x] Send confirmation email on Waiting List signup
