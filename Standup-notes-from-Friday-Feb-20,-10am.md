@@ -1,10 +1,10 @@
 ## End of day goals:
 
 ### Bren:
-- [ ] Complete Dashboard
+- [x] Complete Dashboard
   - [x] Build out History page to show escrow emails
   - [x] Update Settings page as Christian mentioned
-  - [ ] Make it look nice overall
+  - [x] Make it look nice overall
 
 ### Christian:
 - [x] Reformat the settings page
@@ -23,6 +23,6 @@
 
 ### David:
 - [x] Get the new landing page deployed
-- [ ] Incorporate Junior's feedback for landing page
+- [ ] ~Incorporate Junior's feedback for landing page~ *Punting for now*
 - [ ] Usable new landing page on mobile
 - [ ] Send confirmation email on Waiting List signup
