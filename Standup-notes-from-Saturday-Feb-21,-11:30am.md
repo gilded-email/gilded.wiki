@@ -1,24 +1,24 @@
-## Daily goals:
+### Daily goals:
 
-### Neil today:
+#### Neil today:
 - [ ] Dynamic payment form
 
-### Bren today:
+#### Bren today:
 - [ ] Show the full email in the dashboard
 
-### Christian today:
+#### Christian today:
 - [ ] Reorganized Accounts into Settings and Payments
 - [ ] And adding Stripe feature to Account to be paid out
 
-### David today:
+#### David today:
 - [ ] Homepage fully mobile responsive
 - [ ] Refactor userController code for code cleanup
 
 ---------------
 
-## Still needed for MVP
+### Still needed for MVP
 
-### Dashboard:
+#### Dashboard:
   - [ ] Emails Page completed
     - [ ] Show the old messages
   - [ ] VIPs Page completed
@@ -27,8 +27,8 @@
     - [ ] Refactoring titles
   - [ ] Add user analytics
 
-### Login / Join
+#### Login / Join
   - [ ] Error handling
 
-### Server mail handling
+#### Server mail handling
   - [ ] Error handling
