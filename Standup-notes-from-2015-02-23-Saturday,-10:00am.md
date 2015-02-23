@@ -1,7 +1,7 @@
 We've recapped user feedback from sharing with others over the weekend.
 
 ### Next steps:
-- [ ] Fully test everything ourselves
+- [x] Fully test everything ourselves
 - [ ] Go live to beta signups
 
 #### Minor tweaks still needed:
