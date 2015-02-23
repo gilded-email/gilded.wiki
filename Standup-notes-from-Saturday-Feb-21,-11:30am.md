@@ -1,13 +1,13 @@
 ### Daily goals:
 
 #### Neil today:
-- [ ] Dynamic payment form
+- [x] Dynamic payment form
 
 #### Bren today:
 - [ ] Show the full email in the dashboard
 
 #### Christian today:
-- [ ] Reorganized Accounts into Settings and Payments
+- [x] Reorganized Accounts into Settings and Payments
 - [ ] And adding Stripe feature to Account to be paid out
 
 #### David today:
