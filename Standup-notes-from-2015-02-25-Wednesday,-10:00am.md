@@ -17,6 +17,7 @@ For the most part, everything's working as expected.
 * Adjustments to Payment Settings page
   - [ ] current card should say "Last 4", instead of the X's, for American Express
   - [ ] should say 'Debit Card Info', instead of Credit Card info
+  - [ ] Placeholder for entering Card Number shouldn't have `X`'s or spaces
 
 * Signup error doesn't say if the conflict is in email or username
 
