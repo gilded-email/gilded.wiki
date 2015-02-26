@@ -4,7 +4,7 @@
 * Talk about tech stack as they are being used
 
 #### Rob:
-switching tabs was confusing. people were reading our emails
+* switching tabs was confusing. people were reading our emails
 
 #### Alan:
 * lead time took to long to get into the product
