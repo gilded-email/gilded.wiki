@@ -7,10 +7,10 @@
   - [ ] Forward along the original attachments when the escrow is released
 
 #### David:
-- [ ] Finish the Reset Password on the server
+- [x] Finish the Reset Password on the server
 - [ ] Fix TravisCI
 - [ ] Fixing the Change Password to require current password
-  - [ ] Add User.reenterPassword middleware
+  - [x] Add User.checkPassword middleware
 
 #### Christian:
 - [ ] Finish out Reset Password
@@ -21,5 +21,5 @@
 #### Bren:
 - [ ] Add a calculator to the Rate change
 - [ ] Default route to Emails page on the Dashboard
-- [ ] Add highlighting in Dashboard nav-bar for curent page
+- [ ] Add highlighting in Dashboard nav-bar for current page
 - [ ] Start making dashboard mobile responsive
