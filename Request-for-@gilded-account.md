@@ -1,6 +1,6 @@
-name: > David Ernst
-email: > github@dsernst.com
-subject: > @gilded account
+name: `David Ernst`
+email: `github@dsernst.com`
+subject: `@gilded account`
 body:
 
 > Hi Github,
