@@ -20,6 +20,6 @@
 
 #### Bren:
 - [ ] Add a calculator to the Rate change
-- [ ] Default route to Emails page on the Dashboard
-- [ ] Add highlighting in Dashboard nav-bar for current page
+- [x] Default route to Emails page on the Dashboard
+- [x] Add highlighting in Dashboard nav-bar for current page
 - [ ] Start making dashboard mobile responsive
