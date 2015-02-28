@@ -19,7 +19,7 @@
   - [ ] Static page for expired token
 
 #### Bren:
-- [ ] Add a calculator to the Rate change
+- [x] Add a calculator to the Rate change
 - [x] Default route to Emails page on the Dashboard
 - [x] Add highlighting in Dashboard nav-bar for current page
 - [ ] Start making dashboard mobile responsive
