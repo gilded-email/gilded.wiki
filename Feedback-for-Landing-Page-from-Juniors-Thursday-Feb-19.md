@@ -5,7 +5,7 @@
 - [x] .viptext red is too red. "It's a little sleezy"
 * #vip text is positioned too high.
   - [ ] center vertically
-- [ ] make signup.html #thankyou punctuation more consistent
+- [x] make signup.html #thankyou punctuation more consistent
 - [ ] add "Sign up another" link to signup.html #thankyou
 * `nav > a:active` highlighted two at once
 * Switching pages to Signup.html affected credibility
