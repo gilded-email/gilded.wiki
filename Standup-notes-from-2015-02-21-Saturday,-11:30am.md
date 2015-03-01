@@ -8,7 +8,7 @@
 
 #### Christian today:
 - [x] Reorganized Accounts into Settings and Payments
-- [ ] And adding Stripe feature to Account to be paid out
+- [x] And adding Stripe feature to Account to be paid out
 
 #### David today:
 - [x] Homepage fully mobile responsive
@@ -19,16 +19,16 @@
 ### Still needed for MVP
 
 #### Dashboard:
-  - [ ] Emails Page completed
-    - [ ] Show the old messages
-  - [ ] VIPs Page completed
-    - [ ] Email Address validation
+  - [x] Emails Page completed
+    - [x] Show the old messages
+  - [x] VIPs Page completed
+    - [x] Email Address validation
   - [x] Settings Page Completed
     - [x] Refactoring titles
   - [ ] Add user analytics
 
 #### Login / Join
-  - [ ] Error handling
+  - [x] Error handling
 
 #### Server mail handling
   - [ ] Error handling
