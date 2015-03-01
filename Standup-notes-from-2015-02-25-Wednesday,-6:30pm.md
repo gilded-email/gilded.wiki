@@ -1,10 +1,10 @@
 Neil:
-* finish welcome Email feature by tonight
-* finish payment email template tomorrow
+- [x] finish welcome Email feature by tonight
+- [x] finish payment email template tomorrow
 
 Bren:
-* will take on clarifying the Signup conflict error username/email
+- [x] will take on clarifying the Signup conflict error username/email
 
 Christian & David:
-* finishing the Forgot Username feature
-* adding the Forgot Password feature
+- [x] finishing the Forgot Username feature
+- [x] adding the Forgot Password feature
