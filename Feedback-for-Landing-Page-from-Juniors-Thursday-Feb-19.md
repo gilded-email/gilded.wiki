@@ -1,7 +1,7 @@
 #### Above the fold:
 
 - [ ] "`GILDED` looks like it can't decide between white & gold. Looks off white"
-- [ ] `nav > a:active` highlighted two at once
+- [x] `nav > a:active` highlighted two at once
 - [ ] Full-height landing image. On large desktops.
 - [ ] s/Take back/Take/   `'back' seems unnecessary`
 
@@ -10,7 +10,7 @@
 - [ ] increase img#works margin-bottom
 - [ ] "Envelope doesn't look gold". Needs shine.
 
-- [ ] #time tagline is superfluous. repeats above the fold taglines
+- [x] #time tagline is superfluous. repeats above the fold taglines
 - [x] .viptext red is too red. "It's a little sleezy"
 - [ ] #vip text is positioned too high. center vertically
 
