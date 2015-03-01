@@ -5,13 +5,13 @@ We've recapped user feedback from sharing with others over the weekend.
 - [ ] Go live to beta signups
 
 #### Minor tweaks still needed:
-- [ ] Add full gilded address to Dashboard, so they get more used to seeing it written out
+- [x] Add full gilded address to Dashboard, so they get more used to seeing it written out
 - [ ] Make it clear in signup form that their username will become their Gilded address
 
 
 #### would like to do but not highest priority 
 - [ ] Change their password should ask for their old password, and ask them to confirm their new password
-- [ ] See full emails from Dashboard
+- [x] See full emails from Dashboard
 
 
 -----------
