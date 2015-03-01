@@ -2,7 +2,7 @@
 * s/Take back/Take/   `'back' seems unnecessary`
 - [ ] increase img#works margin-bottom
 * #time tagline is superfluous. repeats above the fold taglines
-* .viptext red is too red. "It's a little sleezy"
+- [x] .viptext red is too red. "It's a little sleezy"
 * #vip text is positioned too high.
   - [ ] center vertically
 - [ ] make signup.html #thankyou punctuation more consistent
@@ -11,7 +11,7 @@
 * Switching pages to Signup.html affected credibility
 - [ ] Turn `<Join>` into inline form
 * Testimonial blockquote vertical white lines seem inconsistent. (Maybe? Beth not 100% sure)
-- [ ] Change `Back to top` color to white
+- [x] Change `Back to top` color to white
 * "texture feels like failed to load"
   * "clashes with nature images"
   - [ ] try white instead? e.g. Spotify.com
