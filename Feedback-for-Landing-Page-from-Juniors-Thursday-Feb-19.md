@@ -1,6 +1,6 @@
 #### Above the fold:
 
-- [ ] "`GILDED` looks like it can't decide between white & gold. Looks off white"
+- [x] "`GILDED` looks like it can't decide between white & gold. Looks off white"
 - [x] `nav > a:active` highlighted two at once
 - [ ] Full-height landing image. On large desktops.
 - [ ] s/Take back/Take/   `'back' seems unnecessary`
