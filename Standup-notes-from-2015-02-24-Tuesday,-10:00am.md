@@ -7,9 +7,9 @@
 ### In the pipeline:
 - [ ] Compose message from Dashboard
 - [x] Showing logged-in email address from dashboard
-- [ ] update the copy on the homepage
-- [ ] Dashboard mobile responsiveness
+- [x] update the copy on the homepage
+- [x] Dashboard mobile responsiveness
 - [ ] admin@, welcome@, jenkins@ addresses shouldn't ask for money
-- [ ] design of "Payment Request" email
+- [x] design of "Payment Request" email
 - [ ] domain whitelisting
 - [ ] Read Receipt support
