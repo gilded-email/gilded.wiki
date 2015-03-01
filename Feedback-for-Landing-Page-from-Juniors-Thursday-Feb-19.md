@@ -11,15 +11,10 @@
 - [ ] Turn `<Join>` into inline form
 * Testimonial blockquote vertical white lines seem inconsistent. (Maybe? Beth not 100% sure)
 - [x] Change `Back to top` color to white
-* "texture feels like failed to load"
-  * "clashes with nature images"
-  - [ ] try white instead? e.g. Spotify.com
+- [ ] "texture feels like failed to load... clashes with nature images". try white instead? e.g. Spotify.com
 * "Envelope doesn't look gold". Needs shine.
 * "`GILDED` looks like it can't decide between white & gold. Looks off white"
-* "Want of information"
-  * should match product.
-  * doesn't seem related to email
+* "Want of information... should match product... doesn't seem related to email"
 * suggestion to try adding pictures of things in focus. Maybe too much out of focus.
 * suggestion for picture of mailbox stuff with envelopes
-* "Definitely say `postage stamp for email`"
-  * "could be one of the 1st things on the page"
+* "Definitely say `postage stamp for email`... could be one of the 1st things on the page"
