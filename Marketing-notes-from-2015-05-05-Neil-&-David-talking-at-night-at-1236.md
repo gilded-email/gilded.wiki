@@ -1,0 +1,35 @@
+Gilded Marketing:
+
+- Posting to:
+  - Reddit
+  - Hacker News
+  - LinkedIn
+  - BuzzFeed
+  - Wired
+  - TechCrunch
+  - Mashable
+  - SiliconAlley
+- Writing a blog post
+  - Here's what we made
+  - Here's what it does
+  - Here's why we did this
+  - Here's how it will make your life more awesome
+  - Here's how to use it
+- Remarketing campaign
+  - Text ad: 
+    - Make money from email
+    - Declutter your inbox
+    - Other 100s of taglines
+  - Banner ad:
+- "Go after each of the niche's"
+- Cold email VIPs
+  - Celebrities
+  - Journalists
+  - Profession Agents
+    - Muscians
+    - Athletes
+    - Celebrities'
+    - Comedians
+    - Actors
+  - Directors of Charities
+  - Angel Investors / VCs
